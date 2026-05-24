@@ -1,0 +1,1 @@
+let SECRET = "swift_default2"
